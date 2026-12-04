@@ -17,7 +17,7 @@ public:
             m[s[i]]++;
             m[t[i]]--;
         }
-        for(auto i:m){
+        for(pair<char,int> i:m){
             if(i.second!=0){
                 return false;
             }
